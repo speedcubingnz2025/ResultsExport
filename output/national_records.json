@@ -4,7 +4,7 @@
       "event_id": "222",
       "person_name": "Connor Johnson",
       "person_id": "2022JOHN14",
-      "average": 128
+      "average": 127
     },
     {
       "event_id": "333",
@@ -58,19 +58,19 @@
       "event_id": "666",
       "person_name": "Dwyane Ramos",
       "person_id": "2019RAMO05",
-      "average": 8495
+      "average": 8398
     },
     {
       "event_id": "777",
       "person_name": "Henry Eyles",
       "person_id": "2021EYLE01",
-      "average": 12974
+      "average": 12738
     },
     {
       "event_id": "clock",
       "person_name": "Lachlan Gibson",
       "person_id": "2022GIBS04",
-      "average": 226
+      "average": 214
     },
     {
       "event_id": "minx",
@@ -82,7 +82,7 @@
       "event_id": "pyram",
       "person_name": "Jasper Murray",
       "person_id": "2018MURR03",
-      "average": 140
+      "average": 127
     },
     {
       "event_id": "skewb",
@@ -112,9 +112,9 @@
     },
     {
       "event_id": "333bf",
-      "person_name": "James Macdiarmid",
-      "person_id": "2015MACD03",
-      "best": 1753
+      "person_name": "Jack McDougall",
+      "person_id": "2020MCDO01",
+      "best": 1666
     },
     {
       "event_id": "333fm",
@@ -168,7 +168,7 @@
       "event_id": "777",
       "person_name": "Dwyane Ramos",
       "person_id": "2019RAMO05",
-      "best": 12022
+      "best": 11981
     },
     {
       "event_id": "clock",
