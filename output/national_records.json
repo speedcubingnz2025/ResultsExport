@@ -2,9 +2,9 @@
   "averages": [
     {
       "event_id": "222",
-      "person_name": "Connor Johnson",
-      "person_id": "2022JOHN14",
-      "average": 127
+      "person_name": "Seth Nasol",
+      "person_id": "2023NASO01",
+      "average": 98
     },
     {
       "event_id": "333",
@@ -28,7 +28,7 @@
       "event_id": "333oh",
       "person_name": "Dwyane Ramos",
       "person_id": "2019RAMO05",
-      "average": 836
+      "average": 831
     },
     {
       "event_id": "444",
@@ -130,9 +130,9 @@
     },
     {
       "event_id": "333oh",
-      "person_name": "Jasper Murray",
-      "person_id": "2018MURR03",
-      "best": 687
+      "person_name": "Dwyane Ramos",
+      "person_id": "2019RAMO05",
+      "best": 676
     },
     {
       "event_id": "444",
