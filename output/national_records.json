@@ -32,9 +32,9 @@
     },
     {
       "event_id": "444",
-      "person_name": "Alexander Vujcich",
-      "person_id": "2019VUJC01",
-      "average": 2291
+      "person_name": "Andrew Feng",
+      "person_id": "2020FENG02",
+      "average": 2236
     },
     {
       "event_id": "444bf",
@@ -46,7 +46,7 @@
       "event_id": "555",
       "person_name": "Andrew Feng",
       "person_id": "2020FENG02",
-      "average": 4096
+      "average": 3960
     },
     {
       "event_id": "555bf",
@@ -56,15 +56,15 @@
     },
     {
       "event_id": "666",
-      "person_name": "Dwyane Ramos",
-      "person_id": "2019RAMO05",
-      "average": 8398
+      "person_name": "Andrew Feng",
+      "person_id": "2020FENG02",
+      "average": 7960
     },
     {
       "event_id": "777",
-      "person_name": "Henry Eyles",
-      "person_id": "2021EYLE01",
-      "average": 12738
+      "person_name": "Dwyane Ramos",
+      "person_id": "2019RAMO05",
+      "average": 12454
     },
     {
       "event_id": "clock",
@@ -76,7 +76,7 @@
       "event_id": "minx",
       "person_name": "Alexander Vujcich",
       "person_id": "2019VUJC01",
-      "average": 2660
+      "average": 2458
     },
     {
       "event_id": "pyram",
@@ -144,7 +144,7 @@
       "event_id": "444bf",
       "person_name": "Jack McDougall",
       "person_id": "2020MCDO01",
-      "best": 9076
+      "best": 8346
     },
     {
       "event_id": "555",
@@ -160,15 +160,15 @@
     },
     {
       "event_id": "666",
-      "person_name": "Dwyane Ramos",
-      "person_id": "2019RAMO05",
-      "best": 7571
+      "person_name": "Henry Eyles",
+      "person_id": "2021EYLE01",
+      "best": 7434
     },
     {
       "event_id": "777",
-      "person_name": "Dwyane Ramos",
-      "person_id": "2019RAMO05",
-      "best": 11981
+      "person_name": "Henry Eyles",
+      "person_id": "2021EYLE01",
+      "best": 11761
     },
     {
       "event_id": "clock",
@@ -180,7 +180,7 @@
       "event_id": "minx",
       "person_name": "Alexander Vujcich",
       "person_id": "2019VUJC01",
-      "best": 2232
+      "best": 2171
     },
     {
       "event_id": "pyram",
